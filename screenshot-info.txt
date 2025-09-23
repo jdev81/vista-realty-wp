@@ -1,0 +1,18 @@
+SCREENSHOT PLACEHOLDER
+
+To complete the theme, you should add a screenshot.png file (1200x900px) showing the theme's appearance.
+
+This screenshot will be displayed in the WordPress admin when users browse themes.
+
+The screenshot should show:
+- The hero section with background image
+- Part of the features section
+- Clean, modern design
+- Professional real estate aesthetic
+
+You can create this screenshot by:
+1. Setting up the theme on a WordPress site
+2. Customizing it with appropriate content and images
+3. Taking a screenshot of the homepage
+4. Resizing to 1200x900px
+5. Saving as screenshot.png in the theme root directory
